@@ -12,8 +12,8 @@ if os.environ.get('AWS_LAMBDA_FUNCTION_NAME') is None:
     except ImportError:
         pass  # dotenv not available in Lambda environment
 
-# Known tags for company-specific photo tagging
-COMPANY_TAGS = ["centennial", "enbridge", "gm", "hatch", "magna", "studica", "tdsynnex"]
+# Known tags for label-specific photo tagging
+COMPANY_TAGS = []
 
 # Testing configuration
 TEST_MODE = os.environ.get('TEST_MODE', 'false').lower() == 'true'
