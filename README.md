@@ -12,7 +12,7 @@ Flickr Photo Tagger is a tool that retrives photos from Flickr albums and tags t
 - Skips images that are too small or too large to ensure efficiency
 - Optional feature: Label-specific photo tagging - if a label is in the album name, tag all photos in that album with that label
 
-For more about the architecture and what it can do, see these [slides](https://drive.google.com/file/d/11ERwennEJoUlJ2GPZolx37gyeUX6pdhL/view?usp=drive_link)
+For more about the architecture and what it can do, see these [slides](https://drive.google.com/file/d/11ERwennEJoUlJ2GPZolx37gyeUX6pdhL/view?usp=drive_link).
 
 ## File Structure
 | File | Description |
